@@ -1,0 +1,25 @@
+:root { --cream: #fff8e9; --red: #a93b25; --ink: #292b25; --green: #344b39; }
+body { background: #fffcf5; color: var(--ink); }
+.navbar, footer { background-color: var(--green) !important; }
+.brand-dot { color: #ffba79; }
+.hero { background: var(--cream); }
+.hero h1 { font-family: Georgia, serif; letter-spacing: -0.045em; }
+.hero .lead { max-width: 540px; }
+.eyebrow { color: var(--red); font-size: .77rem; font-weight: 700; letter-spacing: .12em; }
+.btn-main { --bs-btn-color: #fff; --bs-btn-bg: #a93b25; --bs-btn-border-color: #a93b25; --bs-btn-hover-color: #fff; --bs-btn-hover-bg: #84301e; --bs-btn-hover-border-color: #84301e; --bs-btn-active-color: #fff; --bs-btn-active-bg: #84301e; --bs-btn-disabled-color: #fff; --bs-btn-disabled-bg: #a93b25; --bs-btn-disabled-border-color: #a93b25; }
+.hero-art { background: repeating-linear-gradient(45deg,#e6ac68 0 20px,#f4c78d 20px 40px); min-height: 300px; border-radius: 22px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px; }
+.art-ring { background: #fff8e9; border: 4px solid var(--green); border-radius: 50%; width: 220px; height: 220px; display: grid; place-content: center; text-align: center; transform: rotate(-7deg); box-shadow: 6px 8px 0 #344b39; }
+.art-ring span { font-size: 100px; line-height: 1.2; }
+.art-ring small, .art-caption { font-weight: bold; letter-spacing: .1em; color: var(--green); }
+.art-caption { font-size: .7rem; margin-top: 20px; }
+.info-strip { background: var(--green); color: white; font-size: .9rem; }
+.nav-pills { --bs-nav-pills-link-active-bg: #344b39; --bs-nav-link-color: #344b39; --bs-nav-link-hover-color: #a93b25; }
+.nav-pills .nav-link { border: 1px solid #c8cbbd; border-radius: 30px; }
+.menu-card { border: 1px solid #e6e0d4; border-radius: 14px; overflow: hidden; }
+.food-art { min-height: 125px; display: grid; place-items: center; font-size: 64px; background: #f4e5cc; }
+.food-art.sides { background: #e2ead8; }
+.food-art.drinks { background: #f3dbd6; }
+.visit-section { background: #eee9dd; }
+.accordion-button:not(.collapsed) { background: #e2ead8; color: #344b39; }
+section { scroll-margin-top: 1rem; }
+@media (max-width: 575px) { .hero-art { min-height: 260px; } .hero .btn { margin-bottom: .5rem; } }
